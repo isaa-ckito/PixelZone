@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background-color: #0ABDE3; /* Azul eléctrico */
+    padding: 15px 0;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 5px 10px;
+    transition: color 0.3s, background 0.3s;
+    border-radius: 5px;
+}
+
+nav a:hover,
+nav a.activo {
+    color: #FF6B35; /* Naranja */
+    background-color: rgba(255,107,53,0.1); /* Sutil fondo naranja */
+}
+
+main {
+    padding: 20px;
+}
+
+.seccion {
+    background-color: #fff;
+    padding: 30px 20px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contacto ul {
+    list-style: none;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.contacto li {
+    margin: 10px 0;
+}
+
+.contacto a {
+    color: #A4DE02; /* Verde lima */
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background-color: #0ABDE3; /* Azul eléctrico */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.contacto a:hover {
+    color: #fff;
+    background-color: #FF6B35; /* Naranja */
+}
+
+footer {
+    background-color: #0ABDE3; /* Azul eléctrico */
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+}
